@@ -7,6 +7,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+        defaults:
+      run:
+        working-directory: GlanceCaps-1.1.2
     steps:
       - uses: actions/checkout@v4
 
@@ -47,4 +50,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: GlanceCaps-APK
-          path: app/build/outputs/apk/debug/*.apk
+          path: GlanceCaps-1.1.2/app/build/outputs/apk/debug/*.apk
